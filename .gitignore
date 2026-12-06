@@ -1,0 +1,26 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE settings
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs and temporary files
+*.log
+.tmp/
+
+# Environment files and local secrets
+.env
+.env.*
+!.env.example
+
+# Build and dependency outputs (keep tool-specific lockfiles tracked)
+build/
+dist/
+out/
+coverage/
+node_modules/
+vendor/
