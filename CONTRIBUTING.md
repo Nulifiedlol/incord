@@ -22,4 +22,4 @@ Do not include real credentials, private messages, or personal data in commits, 
 
 ## Current project status
 
-There is no application stack or automated test suite yet. Once these are established, this document will be updated with setup, formatting, and test instructions.
+The application uses Next.js, Supabase, and Vercel. See the README for setup. Before opening a pull request, run `npm run lint`, `npx tsc --noEmit`, `npm test`, and `npm run build`. Database changes belong in `supabase/migrations/` and must enable row-level security on every exposed table, with tests in `tests/db/`.

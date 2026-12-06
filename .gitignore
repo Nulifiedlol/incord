@@ -24,3 +24,8 @@ out/
 coverage/
 node_modules/
 vendor/
+
+# Next.js and TypeScript build output
+.next/
+next-env.d.ts
+*.tsbuildinfo
